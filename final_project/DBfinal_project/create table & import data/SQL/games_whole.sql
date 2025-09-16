@@ -1,0 +1,23 @@
+CREATE TABLE games_whole (
+    GAME_DATE_EST VARCHAR(15),
+    GAME_ID INT ,
+    --GAME_STATUS_TEXT CHAR(5),
+    HOME_TEAM_ID INT,
+    VISITOR_TEAM_ID INT,
+    SEASON INT,
+    --TEAM_ID_home INT,
+    PTS_home INT,
+    FG_PCT_home DOUBLE PRECISION,
+    FT_PCT_home DOUBLE PRECISION,
+    FG3_PCT_home DOUBLE PRECISION,
+    AST_home INT,
+    REB_home INT,
+    --TEAM_ID_away INT,
+    PTS_away INT,
+    FG_PCT_away DOUBLE PRECISION,
+    FT_PCT_away DOUBLE PRECISION,
+    FG3_PCT_away DOUBLE PRECISION,
+    AST_away INT,
+    REB_away INT,
+    HOME_TEAM_WINS INT
+);

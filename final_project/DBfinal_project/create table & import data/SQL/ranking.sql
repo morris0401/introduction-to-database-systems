@@ -1,0 +1,14 @@
+CREATE TABLE ranking as
+select
+    TEAM_ID,
+    SEASON_ID INT,
+    STANDINGSDATE VARCHAR(15),
+    CONFERENCE CHAR(4),
+    TEAM VARCHAR(50),
+    G INT,
+    W INT,
+    L INT,
+    W_PCT DOUBLE PRECISION,
+    HOME_RECORD VARCHAR(10),
+    ROAD_RECORD VARCHAR(10),
+from ranking_whole

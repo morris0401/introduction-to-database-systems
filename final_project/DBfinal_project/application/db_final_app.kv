@@ -1,0 +1,422 @@
+WindowManager:
+    FirstWindow:
+    SecondWindow:
+    ThirdWindow:
+    ForthWindow:
+    FifthWindow
+
+<FirstWindow>:
+    name: "first"
+
+    BoxLayout:
+        orientation: "vertical"
+        size: root.width, root.height
+
+        padding: 30
+        spacing: 30
+
+        Image: 
+            source: r"C:\Users\USER\OneDrive\桌面\DB_final\1200px-National_Basketball_Association_logo.jpg"
+            allow_stretch: True
+            keep_ratio: True
+
+        Label:
+            text: "NBA Data Analysis App"
+            font_size: 48
+        Button:
+            text: "Click me to Start"
+            font_size: 32
+            on_release: 
+                app.root.current = "second"
+                # left, right, up, down
+                root.manager.transition.direction = "left"
+
+<SecondWindow>:
+    name: "second"
+
+    BoxLayout:
+        orientation: "vertical"
+        size: root.width, root.height
+
+        padding: 30
+        spacing: 30
+
+        Label:
+            text: "Options"
+            font_size: 32
+        GridLayout:
+            cols: 3
+            Button:
+                text: "Player Analysis"
+                font_size: 32
+                on_release: 
+                    app.root.current = "third"
+                    root.manager.transition.direction = "left"
+            Button:
+                text: "Player Graph Analysis"
+                font_size: 32
+                on_release: 
+                    app.root.current = "forth"
+                    root.manager.transition.direction = "left"
+            Button:
+                text: "Teams Analysis"
+                font_size: 32
+                on_release: 
+                    app.root.current = "fifth"
+                    root.manager.transition.direction = "left"
+
+<ThirdWindow>:
+    name: "third"
+
+    BoxLayout:
+        orientation: "vertical"
+        size: root.width, root.height
+
+        padding: 30
+        spacing: 30
+
+        GridLayout:
+            cols: 2
+            size_hint: (1, 0.15)
+            Label:
+                text: "Pleas Input one NBA Player Name:"
+                font_size: 32
+            TextInput:
+                id: player_input
+                multiline: False
+
+        Label:
+            size_hint: (1, 0.05)
+            text: "Personal Average"
+            font_size: 24
+
+        GridLayout:
+            cols: 4
+            size_hint: (1, 0.5)
+            Label:
+                text: "Average FGM : "
+                font_size: 24
+            Label:
+                id: player_FGM
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Average : FGPCT"
+                font_size: 24
+            Label:
+                id: player_FGPCT
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Average : FG3M"
+                font_size: 24
+            Label:
+                id: player_FG3M
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Average : FG3A"
+                font_size: 24
+            Label:
+                id: player_FG3A
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Average : FG3_PCT"
+                font_size: 24
+            Label:
+                id: player_FG3_PCT
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Average : FTM"
+                font_size: 24
+            Label:
+                id: player_FTM
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Average : FTA"
+                font_size: 24
+            Label:
+                id: player_FTA
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Average : FT_PCT"
+                font_size: 24
+            Label:
+                id: player_FT_PCT
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Average : OREB"
+                font_size: 24
+            Label:
+                id: player_OREB
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Average : DREB"
+                font_size: 24
+            Label:
+                id: player_DREB
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Avg : REB"
+                font_size: 24
+            Label:
+                id: player_REB
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Avg : AST"
+                font_size: 24
+            Label:
+                id: player_AST
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Average : STL"
+                font_size: 24
+            Label:
+                id: player_STL
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Average : BLK"
+                font_size: 24
+            Label:
+                id: player_BLK
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Average : PF"
+                font_size: 24
+            Label:
+                id: player_PF
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Avg : PTS"
+                font_size: 24
+            Label:
+                id: player_PTS
+                text: "Anything"
+                font_size: 24
+
+        Label:
+            size_hint: (1, 0.05)
+            text: "Personal Maximum"
+            font_size: 24
+
+        GridLayout:
+            cols: 2
+            size_hint: (1, 0.3)
+            Label:
+                text: "Max : REB"
+                font_size: 24
+            Label:
+                id: player_REB_max
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Max : AST"
+                font_size: 24
+            Label:
+                id: player_AST_max
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Max : PTS"
+                font_size: 24
+            Label:
+                id: player_PTS_max
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Triple Double"
+                font_size: 24
+            Label:
+                id: player_triple
+                text: "Anything"
+                font_size: 24
+
+
+        Button:
+            text: "Submit"
+            font_size: 32
+            size_hint: (1, 0.15)
+
+            on_press: root.print_analysis()
+            #on_release: Factory.MyPopup().open()
+        Button:
+            text: "Go Back"
+            font_size: 32
+            size_hint: (1, 0.15)
+            on_release:
+                app.root.current = "second"
+                root.manager.transition.direction = "right"
+
+
+<ForthWindow>
+    name: "forth"
+
+    BoxLayout:
+        orientation: "vertical"
+        size: root.width, root.height
+
+        padding: 30
+        spacing: 30
+
+        GridLayout:
+            cols: 2
+            size_hint: (1, 0.15)
+            Label:
+                text: "Pleas Input one NBA Team Name:"
+                font_size: 32
+            TextInput:
+                id: player_input
+                multiline: False
+
+        Label:
+            size_hint: (1, 0.2)
+            id: processed_check
+            text: "You Should Submit Name First Then Draw Graph!\n\n              Please Wait For A Few Minutes"
+            font_size: 32
+
+        GridLayout:
+            cols: 2
+            #size_hint: (1, 0.15)
+            spacing: 30
+            padding: 30
+            Button:
+                text: "Point Per Game"
+                font_size: 32
+                on_press: root.draw1()
+            Button:
+                text: "3PT Attempt"
+                font_size: 32
+                on_press: root.draw2()
+            Button:
+                text: "Feild Goal Percentage"
+                font_size: 32
+                on_press: root.draw3()
+            Button:
+                text: "3PT Percentage"
+                font_size: 32
+                on_press: root.draw4()
+
+        Button:
+            text: "Submit"
+            font_size: 32
+            size_hint: (1, 0.15)
+
+            on_press: root.processed_analysis()
+            #on_release: Factory.MyPopup().open()
+        Button:
+            text: "Go Back"
+            font_size: 32
+            size_hint: (1, 0.15)
+            on_release:
+                root.back_text_restart()
+                app.root.current = "second"
+                root.manager.transition.direction = "right"
+
+<FifthWindow>
+    name: "fifth"
+
+    BoxLayout:
+        orientation: "vertical"
+        size: root.width, root.height
+
+        padding: 30
+        spacing: 30
+
+        GridLayout:
+            cols: 2
+            Label:
+                text: "Pleas Input one NBA Team Name:"
+                font_size: 32
+            TextInput:
+                id: player_input
+                multiline: False
+            Label:
+                text: "Pleas Input Date:"
+                font_size: 32
+            TextInput:
+                id: player_input_date
+                multiline: False
+
+            Label:
+                text: "Team Name"
+                font_size: 24
+            Label:
+                id: team_name
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Season"
+                font_size: 24
+            Label:
+                id: season
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Game Number : "
+                font_size: 24
+            Label:
+                id: team_G
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Game Win Number : "
+                font_size: 24
+            Label:
+                id: team_W
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "Game Loss Number : "
+                font_size: 24
+            Label:
+                id: team_L
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: " W_PCT"
+                font_size: 24
+            Label:
+                id: team_W_PCT
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "HOME_RECORD"
+                font_size: 24
+            Label:
+                id: team_HOME_RECORD
+                text: "Anything"
+                font_size: 24
+            Label:
+                text: "ROAD_RECORD"
+                font_size: 24
+            Label:
+                id: team_ROAD_RECORD
+                text: "Anything"
+                font_size: 24
+
+        Button:
+            text: "Submit"
+            font_size: 32
+            size_hint: (1, 0.15)
+
+            on_press: root.print_analysis()
+            #on_release: Factory.MyPopup().open()
+        Button:
+            text: "Go Back"
+            font_size: 32
+            size_hint: (1, 0.15)
+            on_release:
+                app.root.current = "second"
+                root.manager.transition.direction = "right"

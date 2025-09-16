@@ -1,0 +1,6 @@
+CREATE TABLE player_whole (
+    PLAYER_NAME VARCHAR(50),
+    TEAM_ID INT,
+    PLAYER_ID INT,
+    SEASON INT
+);
